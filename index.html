@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f3fb">
+  <meta name="theme-color" content="#fbfcfa">
   <meta name="description" content="Selected iOS apps, product work, and writing by Steffon Davis, a product builder and author available in Dallas–Fort Worth.">
   <meta property="og:title" content="Steffon Davis | Product builder and author">
   <meta property="og:description" content="Selected iOS apps, product work, and writing.">
@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://steffondavis.github.io/">
   <title>Steffon Davis | Product builder and author</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -29,12 +29,15 @@
       <div>
         <p class="eyebrow">Product builder &amp; author</p>
         <h1 id="intro">Steffon<br>Davis<span>.</span></h1>
+        <div class="hero-copy">
+          <p>I build tools that help people make decisions, from choosing a headshot to making sense of complex data.</p>
+          <p>I work on product and AI at Hadrian, build iPhone apps with AI assistance, and write about the people who shape what we discover.</p>
+          <a class="button" href="#apps">Explore my work</a>
+        </div>
       </div>
-      <div class="hero-copy">
-        <p>I build tools that help people make decisions, from choosing a headshot to making sense of complex data.</p>
-        <p>I work on product and AI at Hadrian, build iPhone apps with AI assistance, and write about the people who shape what we discover.</p>
-        <a class="button" href="#apps">Explore my work</a>
-      </div>
+      <figure class="portrait">
+        <img src="steffon-davis.webp" width="1000" height="1000" alt="Steffon Davis in a white shirt, seated against a stone wall" fetchpriority="high">
+      </figure>
     </section>
     <section id="apps" class="shell section" aria-labelledby="apps-heading">
       <div class="section-heading">
@@ -77,18 +80,28 @@
         <h2 id="writing-heading">Writing</h2>
       </div>
       <div class="writing-grid">
-        <article class="writing-card book">
-          <p class="eyebrow">Book · Praeger / Bloomsbury · 2019</p>
-          <h3>The Rise of the Curator Class</h3>
-          <p class="subtitle">Changing the Way We Buy, Sell, and Make Everything</p>
-          <p>I wrote about the people who make sense of abundance for others, and how their choices influence what we find, trust, and buy.</p>
-          <a href="https://www.bloomsbury.com/us/rise-of-the-curator-class-9781440860508/">View on Bloomsbury</a>
+        <article class="writing-card">
+          <figure class="writing-art book-art">
+            <img src="curator-class.webp" alt="Cover of The Rise of the Curator Class by Steffon Davis" width="540" height="815" loading="lazy">
+          </figure>
+          <div class="writing-copy">
+            <p class="eyebrow">Book · Praeger / Bloomsbury · 2019</p>
+            <h3>The Rise of the Curator Class</h3>
+            <p class="subtitle">Changing the Way We Buy, Sell, and Make Everything</p>
+            <p>I wrote about the people who make sense of abundance for others, and how their choices influence what we find, trust, and buy.</p>
+            <a href="https://www.bloomsbury.com/us/rise-of-the-curator-class-9781440860508/">View on Bloomsbury</a>
+          </div>
         </article>
-        <article class="writing-card article">
-          <p class="eyebrow">Article · Uber Engineering · 2020</p>
-          <h3>Inside Uber ATG’s Data Mining Operation</h3>
-          <p>I co-authored this look at how our team found real road scenarios in driving data and used them to build datasets for self-driving machine learning.</p>
-          <a href="https://www.uber.com/us/en/blog/uber-atg-data-mining/">Read on Uber Engineering</a>
+        <article class="writing-card">
+          <figure class="writing-art article-art">
+            <img src="uber-atg-article.webp" alt="Uber ATG data visualization with arcing traces arranged in a grid on a dark background" width="1120" height="504" loading="lazy">
+          </figure>
+          <div class="writing-copy">
+            <p class="eyebrow">Article · Uber Engineering · 2020</p>
+            <h3>Inside Uber ATG’s Data Mining Operation</h3>
+            <p>I co-authored this look at how our team found real road scenarios in driving data and used them to build datasets for self-driving machine learning.</p>
+            <a href="https://www.uber.com/us/en/blog/uber-atg-data-mining/">Read on Uber Engineering</a>
+          </div>
         </article>
       </div>
     </section>
@@ -101,19 +114,31 @@
         <div>
           <p class="lead">My work has moved from helping people discover what they like to helping teams make decisions from complex data. I’ve applied that work to art collections, self-driving vehicles, restaurant operations, and manufacturing.</p>
           <article class="career-item">
-            <h3>Hadrian</h3>
+            <h3>
+              <span class="company-mark"><img src="hadrian-mark.png" alt="" width="30" height="30" loading="lazy"></span>
+              <span>Hadrian</span>
+            </h3>
             <p>As a member of the technical staff in product and AI, I work on manufacturing software that connects product lifecycle, enterprise planning, and shop-floor systems.</p>
           </article>
           <article class="career-item">
-            <h3>Atoms / CloudKitchens</h3>
+            <h3>
+              <span class="company-mark"><img src="atoms-mark.png" alt="" width="30" height="30" loading="lazy"></span>
+              <span>Atoms / CloudKitchens</span>
+            </h3>
             <p>I led product work on analytics, data, and AI platforms. That included launching a self-service analytics environment for internal teams and supporting products that serve restaurant partners.</p>
           </article>
           <article class="career-item">
-            <h3>Uber Advanced Technologies Group</h3>
+            <h3>
+              <span class="company-mark"><img src="uber-mark.svg" alt="" width="30" height="30" loading="lazy"></span>
+              <span>Uber Advanced Technologies Group</span>
+            </h3>
             <p>As a senior product manager, I started the data mining and analytics group for Uber’s self-driving project. We helped engineering teams find real road scenarios in driving data and use them to train and evaluate their systems.</p>
           </article>
           <article class="career-item">
-            <h3>Curalytics</h3>
+            <h3>
+              <span class="company-mark"><img src="curalytics-mark.png" alt="" width="30" height="30" loading="lazy"></span>
+              <span>Curalytics</span>
+            </h3>
             <p>I founded a curation analytics startup. In one project with online art community Curiator, we analyzed members’ art collections and mapped shared tastes across the community.</p>
             <div class="links">
               <a href="http://curalytics.com/">Curalytics website</a>
