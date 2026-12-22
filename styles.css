@@ -59,10 +59,10 @@ h2 { font-size: clamp(2.35rem, 4.5vw, 3.9rem); letter-spacing: -.063em; }
 .feature-copy { align-self: center; padding: clamp(1.6rem, 4.5vw, 3.4rem); }
 .feature h3 { margin-block: .5rem 1rem; font-size: clamp(2.45rem, 5vw, 4rem); letter-spacing: -.065em; }
 .feature .links { margin-top: 1.35rem; }
-.app-art { display: grid; place-items: center; min-height: 24rem; padding: 2rem; border-left: 1px solid var(--line); background-color: var(--panel); background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 2rem 2rem; background-position: center; }
+.app-art { display: grid; place-items: center; min-height: 24rem; padding: 2rem; border-left: 1px solid var(--line); background: var(--panel-background); }
 .app-art img { width: auto; max-height: 20rem; border-radius: .85rem; box-shadow: 0 1.1rem 1.8rem #1a2b2029; object-fit: contain; }
-.photo-art { --panel: #e2eee5; --grid: #c9dbce; }
-.stock-art { --panel: #e1ebef; --grid: #c7d9df; }
+.photo-art { --panel-background: linear-gradient(145deg, #eef5ed, #d8e8dd); }
+.stock-art { --panel-background: linear-gradient(145deg, #edf4f8, #d7e6ed); }
 
 .writing-grid, .background-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; }
 .writing-card { display: flex; flex-direction: column; border: 1px solid var(--line); background: var(--surface); }
